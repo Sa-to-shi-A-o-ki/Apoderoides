@@ -16,5 +16,5 @@ Imports:
     Rcpp,
     RcppProgress
 LinkingTo: Rcpp,RcppProgress
-Suggests: knitr, rmarkdown
+Suggests: knitr, rmarkdown, taxize
 VignetteBuilder: knitr
