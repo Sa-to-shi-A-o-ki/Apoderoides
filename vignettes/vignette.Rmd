@@ -107,7 +107,7 @@ calc.Score(testTree,testRankList)
 ```
 The output can be interpreted just like the score for genus. The only difference is the score is based on monophyly of genus or family.
 
-Practically, the list of higher ranks can be obtained using tax_name function in [taxize package](https://cran.r-project.org/web/packages/taxize/index.html). This function can retrieve rank names from online database (ITIS or NCBI). The function `get.upperRank()` returns the genus name of given scientific names assuming that they are connected by underbars. This is useful to search upper ranks to make a rank list.
+Practically, the list of higher ranks can be obtained using tax_name function in [taxize package](https://CRAN.R-project.org/package=taxize). This function can retrieve rank names from online database (ITIS or NCBI). The function `get.upperRank()` returns the genus name of given scientific names assuming that they are connected by underbars. This is useful to search upper ranks to make a rank list.
 
 ```{r}
 library(taxize)
