@@ -12,7 +12,7 @@
 
 <meta name="author" content="Satoshi Aoki" />
 
-<meta name="date" content="2024-07-10" />
+<meta name="date" content="2026-09-17" />
 
 <title>Apoderoides Tutorial</title>
 
@@ -50,8 +50,9 @@ overflow: visible;
 }
 </style>
 <style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -340,7 +341,7 @@ code > span.er { color: #a61717; background-color: #e3d2d2; }
 
 <h1 class="title toc-ignore">Apoderoides Tutorial</h1>
 <h4 class="author"><a href="https://sites.google.com/view/s-aoki">Satoshi Aoki</a></h4>
-<h4 class="date">2024-07-10</h4>
+<h4 class="date">2026-09-17</h4>
 
 
 
@@ -392,15 +393,15 @@ the centroid.</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a><span class="fu">calc.Score</span>(testTree,<span class="at">show_progress=</span><span class="cn">FALSE</span>)[[<span class="dv">1</span>]][<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>,]</span>
 <span id="cb6-2"><a href="#cb6-2" tabindex="-1"></a><span class="co">#&gt;       OTU                         perCladeOTUScore sum   intruder outlier #clade</span></span>
 <span id="cb6-3"><a href="#cb6-3" tabindex="-1"></a><span class="co">#&gt;  [1,] &quot;Araucaria_cunninghamii&quot;    &quot;248&quot;            &quot;248&quot; &quot;0&quot;      &quot;248&quot;   &quot;136&quot; </span></span>
-<span id="cb6-4"><a href="#cb6-4" tabindex="-1"></a><span class="co">#&gt;  [2,] &quot;Thuja_orientalis&quot;          &quot;21&quot;             &quot;21&quot;  &quot;1&quot;      &quot;20&quot;    &quot;121&quot; </span></span>
-<span id="cb6-5"><a href="#cb6-5" tabindex="-1"></a><span class="co">#&gt;  [3,] &quot;Callitropsis_vietnamensis&quot; &quot;7&quot;              &quot;7&quot;   &quot;0&quot;      &quot;7&quot;     &quot;124&quot; </span></span>
-<span id="cb6-6"><a href="#cb6-6" tabindex="-1"></a><span class="co">#&gt;  [4,] &quot;Callitropsis_funebris&quot;     &quot;6&quot;              &quot;6&quot;   &quot;0&quot;      &quot;6&quot;     &quot;123&quot; </span></span>
-<span id="cb6-7"><a href="#cb6-7" tabindex="-1"></a><span class="co">#&gt;  [5,] &quot;Goniophlebium_niponicum&quot;   &quot;5&quot;              &quot;5&quot;   &quot;0&quot;      &quot;5&quot;     &quot;65&quot;  </span></span>
-<span id="cb6-8"><a href="#cb6-8" tabindex="-1"></a><span class="co">#&gt;  [6,] &quot;Dryopteris_crassirhizoma&quot;  &quot;4&quot;              &quot;4&quot;   &quot;0&quot;      &quot;4&quot;     &quot;49&quot;  </span></span>
-<span id="cb6-9"><a href="#cb6-9" tabindex="-1"></a><span class="co">#&gt;  [7,] &quot;Cyclosorus_dentatus&quot;       &quot;4&quot;              &quot;4&quot;   &quot;1&quot;      &quot;3&quot;     &quot;87&quot;  </span></span>
-<span id="cb6-10"><a href="#cb6-10" tabindex="-1"></a><span class="co">#&gt;  [8,] &quot;Juniperus_chinensis&quot;       &quot;3&quot;              &quot;3&quot;   &quot;1&quot;      &quot;2&quot;     &quot;125&quot; </span></span>
-<span id="cb6-11"><a href="#cb6-11" tabindex="-1"></a><span class="co">#&gt;  [9,] &quot;Pteris_vittata&quot;            &quot;2&quot;              &quot;2&quot;   &quot;0&quot;      &quot;2&quot;     &quot;41&quot;  </span></span>
-<span id="cb6-12"><a href="#cb6-12" tabindex="-1"></a><span class="co">#&gt; [10,] &quot;Thelypteris_aurita&quot;        &quot;2&quot;              &quot;2&quot;   &quot;0&quot;      &quot;2&quot;     &quot;79&quot;</span></span></code></pre></div>
+<span id="cb6-4"><a href="#cb6-4" tabindex="-1"></a><span class="co">#&gt;  [2,] &quot;Thuja_orientalis&quot;          &quot;22&quot;             &quot;22&quot;  &quot;2&quot;      &quot;20&quot;    &quot;121&quot; </span></span>
+<span id="cb6-5"><a href="#cb6-5" tabindex="-1"></a><span class="co">#&gt;  [3,] &quot;Callitropsis_vietnamensis&quot; &quot;10&quot;             &quot;10&quot;  &quot;3&quot;      &quot;7&quot;     &quot;124&quot; </span></span>
+<span id="cb6-6"><a href="#cb6-6" tabindex="-1"></a><span class="co">#&gt;  [4,] &quot;Callitropsis_funebris&quot;     &quot;8&quot;              &quot;8&quot;   &quot;2&quot;      &quot;6&quot;     &quot;123&quot; </span></span>
+<span id="cb6-7"><a href="#cb6-7" tabindex="-1"></a><span class="co">#&gt;  [5,] &quot;Goniophlebium_niponicum&quot;   &quot;6&quot;              &quot;6&quot;   &quot;1&quot;      &quot;5&quot;     &quot;65&quot;  </span></span>
+<span id="cb6-8"><a href="#cb6-8" tabindex="-1"></a><span class="co">#&gt;  [6,] &quot;Dryopteris_crassirhizoma&quot;  &quot;5&quot;              &quot;5&quot;   &quot;1&quot;      &quot;4&quot;     &quot;49&quot;  </span></span>
+<span id="cb6-9"><a href="#cb6-9" tabindex="-1"></a><span class="co">#&gt;  [7,] &quot;Cyclosorus_dentatus&quot;       &quot;5&quot;              &quot;5&quot;   &quot;2&quot;      &quot;3&quot;     &quot;87&quot;  </span></span>
+<span id="cb6-10"><a href="#cb6-10" tabindex="-1"></a><span class="co">#&gt;  [8,] &quot;Juniperus_chinensis&quot;       &quot;5&quot;              &quot;5&quot;   &quot;3&quot;      &quot;2&quot;     &quot;125&quot; </span></span>
+<span id="cb6-11"><a href="#cb6-11" tabindex="-1"></a><span class="co">#&gt;  [9,] &quot;Cupressus_duclouxiana&quot;     &quot;4&quot;              &quot;4&quot;   &quot;4&quot;      &quot;0&quot;     &quot;126&quot; </span></span>
+<span id="cb6-12"><a href="#cb6-12" tabindex="-1"></a><span class="co">#&gt; [10,] &quot;Pteris_vittata&quot;            &quot;3&quot;              &quot;3&quot;   &quot;1&quot;      &quot;2&quot;     &quot;41&quot;</span></span></code></pre></div>
 <p>The columns of the calculation results show the following
 information:</p>
 <ul>
@@ -436,10 +437,10 @@ tree called by the following command:</p>
 <span id="cb8-4"><a href="#cb8-4" tabindex="-1"></a><span class="co">#&gt;  [3] &quot;Araucaria_araucana&quot;                   &quot;Araucaria_angustifolia&quot;              </span></span>
 <span id="cb8-5"><a href="#cb8-5" tabindex="-1"></a><span class="co">#&gt;  [5] &quot;Ephedra_sinica&quot;                       &quot;Ephedra_przewalskii&quot;                 </span></span>
 <span id="cb8-6"><a href="#cb8-6" tabindex="-1"></a><span class="co">#&gt;  [7] &quot;Ephedra_monosperma&quot;                   &quot;Cathaya_argyrophylla&quot;                </span></span>
-<span id="cb8-7"><a href="#cb8-7" tabindex="-1"></a><span class="co">#&gt;  [9] &quot;Pseudotsuga_sinensis_var._wilsoniana&quot; &quot;Larix_gmelinii&quot;</span></span></code></pre></div>
-<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" tabindex="-1"></a>testRankList[[<span class="dv">2</span>]][<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span>
-<span id="cb9-2"><a href="#cb9-2" tabindex="-1"></a><span class="co">#&gt;  [1] &quot;Araucariaceae&quot; &quot;Araucariaceae&quot; &quot;Araucariaceae&quot; &quot;Araucariaceae&quot; &quot;Ephedraceae&quot;  </span></span>
-<span id="cb9-3"><a href="#cb9-3" tabindex="-1"></a><span class="co">#&gt;  [6] &quot;Ephedraceae&quot;   &quot;Ephedraceae&quot;   &quot;Pinaceae&quot;      &quot;Pinaceae&quot;      &quot;Pinaceae&quot;</span></span></code></pre></div>
+<span id="cb8-7"><a href="#cb8-7" tabindex="-1"></a><span class="co">#&gt;  [9] &quot;Pseudotsuga_sinensis_var._wilsoniana&quot; &quot;Larix_gmelinii&quot;</span></span>
+<span id="cb8-8"><a href="#cb8-8" tabindex="-1"></a>testRankList[[<span class="dv">2</span>]][<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span>
+<span id="cb8-9"><a href="#cb8-9" tabindex="-1"></a><span class="co">#&gt;  [1] &quot;Araucariaceae&quot; &quot;Araucariaceae&quot; &quot;Araucariaceae&quot; &quot;Araucariaceae&quot; &quot;Ephedraceae&quot;  </span></span>
+<span id="cb8-10"><a href="#cb8-10" tabindex="-1"></a><span class="co">#&gt;  [6] &quot;Ephedraceae&quot;   &quot;Ephedraceae&quot;   &quot;Pinaceae&quot;      &quot;Pinaceae&quot;      &quot;Pinaceae&quot;</span></span></code></pre></div>
 <p>The rank list is a list of size 2. The first element is equivalent to
 a character vector of the tree tips (obtained by, e.g.,
 <code>testTree$tip</code>). The second element is a character vector of
@@ -450,9 +451,32 @@ calculate the score for genus, you can calculate it by setting the genus
 names in the second element of the rank list.</p>
 <p>Using this rank list, the score of test tree for family can be
 calculated by the following command:</p>
-<div class="sourceCode" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" tabindex="-1"></a><span class="fu">calc.Score</span>(testTree,testRankList)</span></code></pre></div>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" tabindex="-1"></a><span class="fu">calc.Score</span>(testTree,testRankList)</span></code></pre></div>
 <p>The output can be interpreted just like the score for genus. The only
 difference is the score is based on monophyly of genus or family.</p>
+<p>Practically, the list of higher ranks can be obtained using tax_name
+function in <a href="https://cran.r-project.org/web/packages/taxize/index.html">taxize
+package</a>. This function can retrieve rank names from online database
+(ITIS or NCBI). The function <code>get.upperRank()</code> returns the
+genus name of given scientific names assuming that they are connected by
+underbars. This is useful to search upper ranks to make a rank list.</p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" tabindex="-1"></a><span class="fu">library</span>(taxize)</span>
+<span id="cb10-2"><a href="#cb10-2" tabindex="-1"></a>familyList<span class="ot">&lt;-</span><span class="fu">tax_name</span>(<span class="fu">get.upperRank</span>(testRankList[[<span class="dv">1</span>]][<span class="dv">1</span><span class="sc">:</span><span class="dv">7</span>]),<span class="at">get=</span><span class="st">&quot;family&quot;</span>,<span class="at">messages=</span><span class="cn">FALSE</span>)</span>
+<span id="cb10-3"><a href="#cb10-3" tabindex="-1"></a>familyList</span>
+<span id="cb10-4"><a href="#cb10-4" tabindex="-1"></a><span class="co">#&gt;     db     query        family</span></span>
+<span id="cb10-5"><a href="#cb10-5" tabindex="-1"></a><span class="co">#&gt; 1 itis  Wollemia          &lt;NA&gt;</span></span>
+<span id="cb10-6"><a href="#cb10-6" tabindex="-1"></a><span class="co">#&gt; 2 itis Araucaria Araucariaceae</span></span>
+<span id="cb10-7"><a href="#cb10-7" tabindex="-1"></a><span class="co">#&gt; 3 itis Araucaria Araucariaceae</span></span>
+<span id="cb10-8"><a href="#cb10-8" tabindex="-1"></a><span class="co">#&gt; 4 itis Araucaria Araucariaceae</span></span>
+<span id="cb10-9"><a href="#cb10-9" tabindex="-1"></a><span class="co">#&gt; 5 itis   Ephedra   Ephedraceae</span></span>
+<span id="cb10-10"><a href="#cb10-10" tabindex="-1"></a><span class="co">#&gt; 6 itis   Ephedra   Ephedraceae</span></span>
+<span id="cb10-11"><a href="#cb10-11" tabindex="-1"></a><span class="co">#&gt; 7 itis   Ephedra   Ephedraceae</span></span></code></pre></div>
+<p>However, the online databases sometimes lack corresponding higher
+rank or have incorrect rank names. While incorrect rank names can be
+highlighted by Apoderoides, missing rank names are problematic for
+Apoderoides since all the tips with no higher ranks are considered to
+share the same nameless rank (““) in Apoderoides. Therefore, missing
+names should be manually supplemented by users.</p>
 </div>
 </div>
 <div id="auto-deletion-of-erroneous-tree-tips" class="section level3">
@@ -494,9 +518,6 @@ brew install libomp</code></pre>
 When it is FALSE, the resultant score is no longer sorted by the
 descending order, and it will be remained as the original order of the
 tree tips.</p>
-<p>The function <code>get.upperRank()</code> returns the genus name of
-given scientific names assuming that they are connected by underbars.
-This may be useful to search upper ranks to make a rank list.</p>
 </div>
 </div>
 
